@@ -1,0 +1,16 @@
+{
+	"id": "c91d5a91-948d-48b0-b730-e1dd6240a5ba",
+	"name": "HG Brasil - Template",
+	"values": [
+		{
+			"key": "api_key",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-04-02T00:55:54.163Z",
+	"_postman_exported_using": "Postman/11.88.4"
+}
