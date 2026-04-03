@@ -20,8 +20,20 @@
               "    pm.response.to.have.status(200);\r",
               "});\r",
               "\r",
-              "//Validate the USD value bigger than zero\r",
-              ""
+              "//pm.test(\"USD buy value is bigger than 5.00\", )\r",
+              "\r",
+              "const response = pm.response.json();\r",
+              "\r",
+              "pm.test(\"USD Buy value is bigger than 5.00\", function(){\r",
+              "    const usdBuyValue = response.results.currencies.USD.buy;\r",
+              "    pm.expect(usdBuyValue).to.be.above(5.00);\r",
+              "    console.log(\"By value is equal to: \" + usdBuyValue);\r",
+              "});\r",
+              "\r",
+              "//testing script to make sure that environmrnt is OK\r",
+              "pm.test(\"environment to be production\", function () {\r",
+              "    pm.expect(pm.environment.get(\"hgbrasil-env\"))\r",
+              "});"
             ],
             "type": "text/javascript",
             "packages": {},
@@ -40,9 +52,21 @@
           }
         }
       ],
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
       "request": {
         "method": "GET",
         "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
         "url": {
           "raw": "{{base_url}}/finance?key={{api_key}}",
           "host": [
