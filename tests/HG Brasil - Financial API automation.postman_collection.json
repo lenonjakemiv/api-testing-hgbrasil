@@ -20,11 +20,8 @@
               "    pm.response.to.have.status(200);\r",
               "});\r",
               "\r",
-              "//Validate the USD value\r",
-              "\r",
-              "pm.test(\"USD value is greater than zero\"), function(){\r",
-              "\r",
-              "}"
+              "//Validate the USD value bigger than zero\r",
+              ""
             ],
             "type": "text/javascript",
             "packages": {},
@@ -34,8 +31,12 @@
         {
           "listen": "prerequest",
           "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
             "packages": {},
-            "type": "text/javascript"
+            "requests": {}
           }
         }
       ],
