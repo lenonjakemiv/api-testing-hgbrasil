@@ -58,7 +58,7 @@
               "  }",
               "};",
               "",
-              "// Senior Move: Iterate through the keys (USD, EUR, GBP) dynamically",
+              "// Iterate through the keys (USD, EUR, GBP) dynamically",
               "Object.keys(currencies).forEach((key) => {",
               "    // Skip the 'source' field since it's just a string, not a currency object",
               "    if (key === 'source') return;",
